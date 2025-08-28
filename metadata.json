@@ -1,0 +1,5 @@
+{
+  "name": "Gemini CRM",
+  "description": "A modern, mobile-friendly CRM web application with a dashboard, contact management, and admin-only user approvals, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
